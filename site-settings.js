@@ -23,5 +23,15 @@ window.SITE_SETTINGS = {
     "show": true,
     "text": "",
     "size": 17
+  },
+  "floatBtns": {
+    "telegram": {
+      "desktop": false,
+      "mobile": false
+    },
+    "backTop": {
+      "desktop": true,
+      "mobile": true
+    }
   }
 };
