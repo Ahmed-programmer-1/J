@@ -13,7 +13,7 @@ window.SITE_SETTINGS = {
   "supabaseUrl": "https://cckwjxzgahttqzievkyu.supabase.co",
   "supabaseAnonKey": "sb_publishable_azLIWptzcRzlV8YukAFWsQ_94dA2QcM",
   "customCode": "",
-  "maintenanceMode": false,
+  "maintenanceMode": true,
   "maintenanceMessage": "الموقع تحت الصيانة حاليًا، هنرجع قريبًا 🛠️",
   "dlNudge": {
     "ids": []
