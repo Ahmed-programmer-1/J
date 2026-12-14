@@ -33,5 +33,6 @@ window.SITE_SETTINGS = {
       "desktop": true,
       "mobile": true
     }
-  }
+  },
+  "indexNowKey": "6bac04eefe5c2774b57de4cbf60068d4"
 };
