@@ -8,9 +8,14 @@ registerCourse("anime-Hunter-Hunter", {
   "nameEn": "Hunter × Hunter",
   "description": "",
   "exclusive": false,
-  "category": "",
+  "category": "شونين",
   "level": "",
-  "categories": [],
+  "categories": [
+    "شونين",
+    "أكشن",
+    "مغامرات",
+    "فانتازيا"
+  ],
   "firstPublishedAt": null,
   "menuSection": "",
   "extraSections": [],
@@ -33,16 +38,18 @@ registerCourse("anime-Hunter-Hunter", {
     "language": "العربية",
     "writer": "يوشيهيرو توغاشي (Yoshihiro Togashi)",
     "levelsCount": "واحد",
-    "status": "",
-    "dubType": "",
+    "status": "paused",
+    "dubType": "dub",
     "subRest": false,
     "country": "اليابان",
     "minAge": "",
-    "releaseDate": [],
-    "grade": "",
-    "yearStart": "",
-    "yearEnd": "",
-    "years": ""
+    "releaseDate": [
+      "new"
+    ],
+    "grade": "1",
+    "yearStart": 2011,
+    "yearEnd": 2014,
+    "years": "2011-2014"
   },
   "videos": []
 });
