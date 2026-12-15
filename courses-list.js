@@ -2,4 +2,4 @@
    قائمة الكورسات المنشورة — تُدار تلقائيًا من admin.html.
    ============================================================ */
 
-window.COURSES_LIST = ["dcds","AAA1"];
+window.COURSES_LIST = ["anime-hantr-hantr","dcds","AAA1"];
